@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EKOPLAST | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+
+    <div class="logo-area">
+      <img src="images/logo.png" alt="EKOPLAST logo">
+    </div>
+
+    <ul class="nav-links">
+      <li>
+        <a href="index.html"
+           data-en="Home"
+           data-pl="Strona główna">
+           Home
+        </a>
+      </li>
+
+      <li>
+        <a href="shop.html"
+           data-en="Shop"
+           data-pl="Sklep">
+           Shop
+        </a>
+      </li>
+
+      <li>
+        <a href="contact.html"
+           class="active"
+           data-en="Contact"
+           data-pl="Kontakt">
+           Contact
+        </a>
+      </li>
+    </ul>
+
+    <button class="language-btn" onclick="switchLanguage()">
+    <span id="flag">🇵🇱</span>
+    <span id="lang-text">PL</span>
+</button>
+
+</button>
+
+      <button class="login-btn"
+              onclick="openLogin()"
+              data-en="Login"
+              data-pl="Logowanie">
+              Login
+      </button>
+    </div>
+
+  </nav>
+</header>
+
+<main class="contact-page">
+
+  <section class="contact-header">
+
+    <h2
+      data-en="Contact Us"
+      data-pl="Skontaktuj się z nami">
+      Contact Us
+    </h2>
+
+    <p
+      data-en="Get in touch with EKOPLAST or visit our location."
+      data-pl="Skontaktuj się z EKOPLAST lub odwiedź naszą lokalizację.">
+      Get in touch with EKOPLAST or visit our location.
+    </p>
+
+  </section>
+
+  <section class="contact-layout">
+
+    <div class="contact-info">
+
+      <h3>EKOPLAST</h3>
+
+      <p>
+        <strong data-en="Location:" data-pl="Lokalizacja:">Location:</strong>
+        <span data-en="Syców, Poland" data-pl="Syców, Polska">Syców, Poland</span>
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        ekoplast.sycow@op.pl
+      </p>
+
+      <p>
+        <strong data-en="Phone:" data-pl="Telefon:">Phone:</strong>
+        +48 609 740 197
+      </p>
+
+      <p>
+        <strong data-en="Opening Hours:" data-pl="Godziny otwarcia:">
+          Opening Hours:
+        </strong>
+
+        <span
+          data-en="Monday - Friday, 8:00 - 16:00"
+          data-pl="Poniedziałek - Piątek, 8:00 - 16:00">
+          Monday - Friday, 8:00 - 16:00
+        </span>
+      </p>
+
+      <h3
+        data-en="Send a Message"
+        data-pl="Wyślij wiadomość">
+        Send a Message
+      </h3>
+
+      <form>
+
+        <input type="text"
+               placeholder="Your name">
+
+        <input type="email"
+               placeholder="Your email">
+
+        <textarea placeholder="Your message"></textarea>
+
+        <button type="button"
+                data-en="Send Message"
+                data-pl="Wyślij wiadomość">
+                Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+    <div class="map-box">
+      <iframe
+        src="https://www.google.com/maps?q=Ekoplast%20Syc%C3%B3w&output=embed"
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <p
+    data-en="© 2026 EKOPLAST"
+    data-pl="© 2026 EKOPLAST">
+    &copy; 2026 EKOPLAST
+</footer>
+
+<div id="login-modal" class="modal">
+
+  <div class="login-content" id="login-content">
+
+    <span class="close" onclick="closeLogin()">&times;</span>
+
+    <h2
+      data-en="Login / Register"
+      data-pl="Logowanie / Rejestracja">
+      Login / Register
+    </h2>
+
+    <input type="email"
+           id="user-email"
+           data-en-placeholder="Email address"
+           data-pl-placeholder="Adres email"
+           placeholder="Email address">
+
+    <input type="password"
+           id="user-password"
+           data-en-placeholder="Password"
+           data-pl-placeholder="Hasło"
+           placeholder="Password">
+
+    <button onclick="loginUser()"
+            data-en="Login"
+            data-pl="Zaloguj">
+            Login
+    </button>
+
+    <button onclick="showRegisterForm()"
+            data-en="Register"
+            data-pl="Zarejestruj">
+            Register
+    </button>
+
+    <p id="login-message"></p>
+
+  </div>
+
+</div>
+
+    <p id="login-message"></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

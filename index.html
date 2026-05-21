@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EKOPLAST | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+
+    <div class="logo-area">
+      <img src="images/logo.png" alt="EKOPLAST logo">
+    </div>
+
+    <ul class="nav-links">
+      <li>
+        <a href="index.html" class="active"
+           data-en="Home"
+           data-pl="Strona główna">
+           Home
+        </a>
+      </li>
+
+      <li>
+        <a href="shop.html"
+           data-en="Shop"
+           data-pl="Sklep">
+           Shop
+        </a>
+      </li>
+
+      <li>
+        <a href="contact.html"
+           data-en="Contact"
+           data-pl="Kontakt">
+           Contact
+        </a>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="language-btn" onclick="switchLanguage()">
+        <span id="flag">🇵🇱</span>
+        <span id="lang-text">PL</span>
+      </button>
+
+      <button class="login-btn"
+              onclick="openLogin()"
+              data-en="Login"
+              data-pl="Logowanie">
+              Login
+      </button>
+    </div>
+
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h2
+        data-en="Packaging and Cleaning Products for Your Business"
+        data-pl="Opakowania i środki czystości dla Twojej firmy">
+        Packaging and Cleaning Products for Your Business
+      </h2>
+
+      <p
+        data-en="EKOPLAST offers practical packaging, containers, bags, cups and professional cleaning products."
+        data-pl="EKOPLAST oferuje praktyczne opakowania, pojemniki, torby, kubki oraz profesjonalne środki czystości.">
+        EKOPLAST offers practical packaging, containers, bags, cups and professional cleaning products.
+      </p>
+
+      <a href="shop.html"
+         class="main-btn"
+         data-en="View Products"
+         data-pl="Zobacz produkty">
+         View Products
+      </a>
+
+    </div>
+
+  </section>
+
+  <section class="about">
+
+    <h2
+      data-en="About Our Shop"
+      data-pl="O naszym sklepie">
+      About Our Shop
+    </h2>
+
+    <p
+      data-en="EKOPLAST has been operating since 2007, offering packaging, containers, cleaning products and catering products for businesses and individual customers. We sell online and in-store, ensuring fast local and nationwide delivery and professional customer service."
+      data-pl="EKOPLAST działa od 2007 roku, oferując opakowania, pojemniki, środki czystości oraz produkty gastronomiczne dla firm i klientów indywidualnych. Prowadzimy sprzedaż online oraz stacjonarną, zapewniając szybką dostawę lokalną i ogólnopolską oraz profesjonalną obsługę klienta.">
+      EKOPLAST has been operating since 2007, offering packaging, containers, cleaning products and catering products for businesses and individual customers. We sell online and in-store, ensuring fast local and nationwide delivery and professional customer service.
+    </p>
+
+  </section>
+
+  <section class="features">
+
+  <div class="feature-card">
+    <img src="images/icons/customer-service.png" alt="Customer service" class="feature-img">
+
+    <h3 data-en="Customer Service" data-pl="Obsługa klienta">
+      Customer Service
+    </h3>
+
+    <p
+      data-en="We help customers choose the right packaging and cleaning products, answer questions and support orders quickly."
+      data-pl="Pomagamy klientom wybrać odpowiednie opakowania i środki czystości, odpowiadamy na pytania i sprawnie obsługujemy zamówienia.">
+      We help customers choose the right packaging and cleaning products, answer questions and support orders quickly.
+    </p>
+  </div>
+
+  <div class="feature-card">
+    <img src="images/icons/returns.png" alt="Returns" class="feature-img">
+
+    <h3 data-en="Returns and Complaints" data-pl="Zwroty i reklamacje">
+      Returns and Complaints
+    </h3>
+
+    <p
+      data-en="Customers have 14 days to return products. We handle complaints clearly and try to solve every issue as fast as possible."
+      data-pl="Klienci mają 14 dni na zwrot produktów. Reklamacje rozpatrujemy jasno i staramy się szybko rozwiązać każdy problem.">
+      Customers have 14 days to return products. We handle complaints clearly and try to solve every issue as fast as possible.
+    </p>
+  </div>
+
+  <div class="feature-card">
+    <img src="images/icons/delivery.png" alt="Delivery" class="feature-img">
+
+    <h3 data-en="Free Delivery from 500 zł" data-pl="Darmowa dostawa od 500 zł">
+      Free Delivery from 500 zł
+    </h3>
+
+    <p
+      data-en="We offer reliable delivery for local customers and nationwide shipping. Orders over 500 zł qualify for free delivery."
+      data-pl="Oferujemy pewną dostawę lokalną oraz wysyłkę na terenie całej Polski. Zamówienia powyżej 500 zł obejmuje darmowa dostawa.">
+      We offer reliable delivery for local customers and nationwide shipping. Orders over 500 zł qualify for free delivery.
+    </p>
+  </div>
+
+</section>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-left">
+    <a href="#" onclick="openPrivacyPolicy(); return false;"
+       data-en="Privacy Policy"
+       data-pl="Polityka Prywatności">
+       Privacy Policy
+    </a>
+  </div>
+
+  <p
+    data-en="© 2026 EKOPLAST"
+    data-pl="© 2026 EKOPLAST">
+    © 2026 EKOPLAST
+  </p>
+
+</footer>
+
+<div id="privacy-modal" class="modal">
+
+  <div class="privacy-content">
+
+    <span class="close" onclick="closePrivacyPolicy()">&times;</span>
+
+    <h2
+      data-en="Privacy Policy"
+      data-pl="Polityka Prywatności">
+      Privacy Policy
+    </h2>
+
+    <div class="privacy-en">
+
+      <h3>1. General Information</h3>
+      <p>
+        This Privacy Policy defines the rules for processing and protecting
+        personal data of users using the EKOPLAST website.
+      </p>
+
+      <p><strong>Data Controller:</strong></p>
+
+      <p>
+        EKOPLAST Pawel Biernacki<br>
+        Ul. Rozana 14, 56-500 Wioska<br>
+        ekoplast.sycow@op.pl<br>
+        +48 609 740 197
+      </p>
+
+      <h3>2. Collected Data</h3>
+
+      <p>The website may collect the following data:</p>
+
+      <ul>
+        <li>Name and surname</li>
+        <li>Email address</li>
+        <li>Phone number</li>
+        <li>IP address</li>
+        <li>Data submitted through contact forms</li>
+        <li>Data saved in cookies</li>
+      </ul>
+
+      <h3>3. Purpose of Data Processing</h3>
+
+      <p>Personal data is processed for the purpose of:</p>
+
+      <ul>
+        <li>Responding to inquiries</li>
+        <li>Providing services</li>
+        <li>Contacting the user</li>
+        <li>Running website statistics</li>
+        <li>Marketing activities, if the user gives consent</li>
+      </ul>
+
+      <h3>4. Legal Basis for Processing</h3>
+
+      <p>
+        Data is processed in accordance with Article 6(1) of the GDPR,
+        in particular on the basis of user consent, performance of a contract
+        or the legitimate interest of the data controller.
+      </p>
+
+      <h3>5. Data Retention Period</h3>
+
+      <p>
+        Data will be stored for the period necessary to achieve the purpose
+        of processing or until the user withdraws consent.
+      </p>
+
+      <h3>6. User Rights</h3>
+
+      <p>The user has the right to:</p>
+
+      <ul>
+        <li>Access their data</li>
+        <li>Correct their data</li>
+        <li>Delete their data</li>
+        <li>Restrict processing</li>
+        <li>Transfer data</li>
+        <li>Object to processing</li>
+        <li>Withdraw consent at any time</li>
+      </ul>
+
+      <p>
+        For matters related to personal data, contact:
+        ekoplast.sycow@op.pl
+      </p>
+
+      <h3>7. Data Sharing</h3>
+
+      <p>
+        Data may be transferred to entities supporting the operation of the website,
+        such as hosting companies, analytics service providers and email operators.
+      </p>
+
+      <h3>8. Cookies</h3>
+
+      <p>The website uses cookies for:</p>
+
+      <ul>
+        <li>Proper operation of the website</li>
+        <li>Running statistics</li>
+        <li>Adjusting content to the user</li>
+      </ul>
+
+    </div>
+
+    <div class="privacy-pl" style="display:none;">
+
+      <h3>1. Informacje ogólne</h3>
+
+      <p>
+        Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony
+        danych osobowych użytkowników korzystających ze strony internetowej EKOPLAST.
+      </p>
+
+      <p><strong>Administratorem danych osobowych jest:</strong></p>
+
+      <p>
+        EKOPLAST Pawel Biernacki<br>
+        Ul. Rozana 14, 56-500 Wioska<br>
+        ekoplast.sycow@op.pl<br>
+        +48 609 740 197
+      </p>
+
+      <h3>2. Zakres zbieranych danych</h3>
+
+      <p>Podczas korzystania ze strony mogą być zbierane następujące dane:</p>
+
+      <ul>
+        <li>Imię i nazwisko</li>
+        <li>Adres e-mail</li>
+        <li>Numer telefonu</li>
+        <li>Adres IP</li>
+        <li>Dane przesyłane w formularzach kontaktowych</li>
+        <li>Dane zapisane w plikach cookies</li>
+      </ul>
+
+      <h3>3. Cel przetwarzania danych</h3>
+
+      <p>Dane osobowe są przetwarzane w celu:</p>
+
+      <ul>
+        <li>Udzielenia odpowiedzi na zapytania</li>
+        <li>Realizacji usług</li>
+        <li>Kontaktu z użytkownikiem</li>
+        <li>Prowadzenia statystyk strony</li>
+        <li>Działań marketingowych, jeśli użytkownik wyrazi zgodę</li>
+      </ul>
+
+      <h3>4. Podstawa prawna przetwarzania</h3>
+
+      <p>
+        Dane przetwarzane są zgodnie z art. 6 ust. 1 RODO,
+        w szczególności na podstawie zgody użytkownika, realizacji umowy
+        lub prawnie uzasadnionego interesu administratora.
+      </p>
+
+      <h3>5. Okres przechowywania danych</h3>
+
+      <p>
+        Dane będą przechowywane przez okres niezbędny do realizacji celu
+        przetwarzania lub do momentu cofnięcia zgody przez użytkownika.
+      </p>
+
+      <h3>6. Prawa użytkownika</h3>
+
+      <p>Użytkownik ma prawo do:</p>
+
+      <ul>
+        <li>Dostępu do swoich danych</li>
+        <li>Sprostowania danych</li>
+        <li>Usunięcia danych</li>
+        <li>Ograniczenia przetwarzania</li>
+        <li>Przenoszenia danych</li>
+        <li>Wniesienia sprzeciwu</li>
+        <li>Cofnięcia zgody w dowolnym momencie</li>
+      </ul>
+
+      <p>
+        W sprawach związanych z danymi osobowymi można kontaktować się pod adresem:
+        ekoplast.sycow@op.pl
+      </p>
+
+      <h3>7. Udostępnianie danych</h3>
+
+      <p>
+        Dane mogą być przekazywane podmiotom wspierającym działanie strony,
+        np. firmie hostingowej, dostawcom usług analitycznych
+        i operatorom poczty elektronicznej.
+      </p>
+
+      <h3>8. Pliki cookies</h3>
+
+      <p>Strona korzysta z plików cookies w celu:</p>
+
+      <ul>
+        <li>Prawidłowego działania strony</li>
+        <li>Prowadzenia statystyk</li>
+        <li>Dostosowania treści do użytkownika</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div id="login-modal" class="modal">
+
+  <div class="login-content" id="login-content">
+
+    <span class="close" onclick="closeLogin()">&times;</span>
+
+    <h2
+      data-en="Login / Register"
+      data-pl="Logowanie / Rejestracja">
+      Login / Register
+    </h2>
+
+    <input type="email"
+           id="user-email"
+           data-en-placeholder="Email address"
+           data-pl-placeholder="Adres email"
+           placeholder="Email address">
+
+    <input type="password"
+           id="user-password"
+           data-en-placeholder="Password"
+           data-pl-placeholder="Hasło"
+           placeholder="Password">
+
+    <button onclick="loginUser()"
+            data-en="Login"
+            data-pl="Zaloguj">
+            Login
+    </button>
+
+    <button onclick="showRegisterForm()"
+            data-en="Register"
+            data-pl="Zarejestruj">
+            Register
+    </button>
+
+    <p id="login-message"></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

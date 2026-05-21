@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EKOPLAST | Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo-area">
+      <img src="images/logo.png" alt="EKOPLAST logo">
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" data-en="Home" data-pl="Strona główna">Home</a></li>
+      <li><a href="shop.html" class="active" data-en="Shop" data-pl="Sklep">Shop</a></li>
+      <li><a href="contact.html" data-en="Contact" data-pl="Kontakt">Contact</a></li>
+    </ul>
+
+   <button class="language-btn" onclick="switchLanguage()">
+    <span id="flag">🇵🇱</span>
+    <span id="lang-text">PL</span>
+</button>
+
+      <button class="login-btn" onclick="openLogin()" data-en="Login" data-pl="Logowanie">Login</button>
+    </div>
+  </nav>
+</header>
+
+<main class="shop-page">
+
+  <section class="shop-header">
+    <h2 data-en="Shop Products" data-pl="Produkty w sklepie">Shop Products</h2>
+    <p data-en="Select a category and add products to your cart."
+       data-pl="Wybierz kategorię i dodaj produkty do koszyka.">
+    </p>
+  </section>
+
+  <section class="category-bar">
+    <button onclick="filterProducts('all')" data-en="All" data-pl="Wszystko">All</button>
+    <button onclick="filterProducts('paper')" data-en="Paper Bags" data-pl="Torebki papierowe">Paper Bags</button>
+    <button onclick="filterProducts('bubble')" data-en="Bubble Wrap" data-pl="Folia bąbelkowa">Bubble Wrap</button>
+    <button onclick="filterProducts('bucket')" data-en="Plastic Buckets" data-pl="Wiaderka plastikowe">Plastic Buckets</button>
+    <button onclick="filterProducts('chemical')" data-en="Ecoshine" data-pl="Ecoshine">Ecoshine</button>
+    <button onclick="filterProducts('plasticBag')" data-en="Plastic Bags" data-pl="Reklamówki foliowe">Plastic Bags</button>
+    <button onclick="filterProducts('cups')" data-en="Cups" data-pl="Kubki">Cups</button>
+    <button onclick="filterProducts('foodContainers')" data-en="Food Containers" data-pl="Pojemniki na żywność">Food Containers</button>
+  </section>
+
+  <section class="shop-layout">
+    <div class="products-grid" id="products-grid"></div>
+
+    <aside class="cart-box">
+      <h2 data-en="Shopping Cart" data-pl="Koszyk">Shopping Cart</h2>
+      <div id="cart-items"></div>
+      <h3>
+        <span data-en="Total:" data-pl="Razem:">Total:</span>
+        <span id="cart-total">0.00</span> zł
+      </h3>
+      <button onclick="checkout()" data-en="Checkout" data-pl="Przejdź do kasy">Checkout</button>
+    </aside>
+  </section>
+
+</main>
+
+<div id="product-modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeProduct()">&times;</span>
+
+    <img id="modal-image" src="" alt="Product image">
+
+    <div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+
+      <h3><span id="modal-price"></span> zł</h3>
+
+      <button id="modal-cart-btn"
+              data-en="Add to Cart"
+              data-pl="Dodaj do koszyka">
+              Add to Cart
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<div id="login-modal" class="modal">
+<div class="login-content" id="login-content">
+    <span class="close" onclick="closeLogin()">&times;</span>
+
+    <h2 data-en="Login / Register" data-pl="Logowanie / Rejestracja">Login / Register</h2>
+
+    <input type="email" id="user-email" placeholder="Email address">
+    <input type="password" id="user-password" placeholder="Password">
+
+    <button onclick="loginUser()" data-en="Login" data-pl="Zaloguj">Login</button>
+    <button onclick="showRegisterForm()"
+        data-en="Register"
+        data-pl="Zarejestruj">
+        Register
+</button>
+
+    <p id="login-message"></p>
+  </div>
+</div>
+
+<div id="checkout-modal" class="modal">
+  <div class="checkout-content">
+    <span class="close" onclick="closeCheckout()">&times;</span>
+
+    <h2 data-en="Checkout" data-pl="Kasa">Checkout</h2>
+    <p data-en="Please choose a payment method:" data-pl="Wybierz metodę płatności:">
+      Please choose a payment method:
+    </p>
+
+    <div class="payment-options">
+
+  <button onclick="selectPayment('Przelewy24')">
+    <img src="images/przelewy24.png" alt="">
+    Przelewy24
+  </button>
+
+  <button onclick="selectPayment('PayPal')">
+    <img src="images/paypal.png" alt="">
+    PayPal
+  </button>
+
+  <button onclick="selectPayment('Credit Card')">
+    <img src="images/card.png" alt="">
+    Credit Card
+  </button>
+
+</div>
+
+    <div id="card-form" class="card-form">
+      <h3 data-en="Credit Card Details" data-pl="Dane karty płatniczej">Credit Card Details</h3>
+
+      <input type="text" placeholder="Cardholder name">
+      <input type="text" placeholder="Card number">
+
+      <div class="card-row">
+        <input type="text" placeholder="MM/YY">
+        <input type="text" placeholder="CVV">
+      </div>
+
+      <button onclick="confirmOrder()" data-en="Pay Now" data-pl="Zapłać teraz">Pay Now</button>
+    </div>
+
+    <button class="confirm-btn" onclick="confirmOrder()" data-en="Confirm Order" data-pl="Potwierdź zamówienie">
+      Confirm Order
+    </button>
+  </div>
+</div>
+
+<footer>
+  <p 
+  data-en="© 2026 EKOPLAST "
+    data-pl="© 2026 EKOPLAST">
+    &copy; 2026 EKOPLAST
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
